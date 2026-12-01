@@ -1,0 +1,10 @@
+{
+  "name": "heartland-business-systems-site",
+  "version": "1.0.0",
+  "description": "Heartland Business Systems, Inc. — company website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
